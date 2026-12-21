@@ -32,6 +32,8 @@ Este repositório reúne referências, ferramentas e recursos compartilháveis p
 
 ## Ferramentas
 
+As estrelas expressam a avaliação pessoal do mantenedor, considerando sua experiência de uso. No site, cinco estrelas aparecem como **Essencial**, três ou quatro como **Recomendado** e uma ou duas como **Novo**. A ampulheta indica um recurso ainda não testado. As avaliações podem mudar com a experiência.
+
 ### CLI
 
 Agentes de coding no terminal — pair programming com IA direto no seu workflow.
@@ -51,11 +53,21 @@ IDEs com IA integrada ao fluxo de edição.
 | Ferramenta               | Descrição                                                                                           | Link                             | Avaliação         |
 | ------------------------ | --------------------------------------------------------------------------------------------------- | ---------------------------------| ------------------ |
 | Zed                      | Editor open-source em Rust, extremamente rápido, suporta Claude, Gemini e modelos locais via Ollama | https://zed.dev/                 | :star::star::star::star::star: |
+| Orca                     | IDE para orquestrar agentes de programação com IA e trabalhar em múltiplos projetos | https://github.com/stablyai/orca | :star::star::star: |
 | VS Code + GitHub Copilot | O VS Code com Copilot nativo e ecossistema de extensões de IA (Continue, Codeium, RooCode)          | https://code.visualstudio.com/   | :star::star::star: |
 | Cursor                   | IDE com IA nativa integrada ao fluxo de edição                                                      | https://cursor.com/              | :star::star:       |
 | Antigravity              | IDE da Google com agente de coding agentico avançado                                                | https://antigravity.google/      | :star:             |
 | Trae                     | IDE gratuita da ByteDance, construída sobre VS Code, com agentes de IA integrados (GPT-4 e Claude)  | https://www.trae.ai/             | :star:             |
 | Windsurf                 | IDE com agente "Cascade" (modos Write, Chat e Turbo), concorrente direto ao Cursor                  | https://windsurf.com/            | :hourglass:        |
+
+### Ditado por voz
+
+Ferramentas para transformar a fala em texto e ditar instruções durante o desenvolvimento.
+
+| Ferramenta | Descrição | Link | Avaliação |
+| ---------- | --------- | ---- | --------- |
+| Wispr Flow | Ditado por voz com IA para escrever texto e instruções em aplicativos | https://wisprflow.ai/ | :star::star::star::star::star: |
+| superwhisper | Ditado e transcrição de voz com IA para transformar fala em texto | https://superwhisper.com/ | :star::star::star::star::star: |
 
 ### Frameworks/Bibliotecas
 
@@ -79,7 +91,7 @@ Servidores MCP e integrações para conectar AI coding tools a serviços externo
 | MCP                | Descrição                                                                                                                     | Link                                                                  | Avaliação   |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------- |
 | Grafana MCP Server | Servidor MCP para acessar instâncias Grafana e o ecossistema ao redor                                                        | https://github.com/grafana/mcp-grafana                                | :hourglass: |
-| Playwright MCP     | Servidor MCP de automação de navegador e testes E2E com Playwright, permitindo interações via snapshots de acessibilidade   | https://github.com/microsoft/playwright-mcp                           | :hourglass: |
+| Playwright MCP     | Servidor MCP de automação de navegador e testes E2E com Playwright, permitindo interações via snapshots de acessibilidade   | https://github.com/microsoft/playwright-mcp                           | :star::star::star: |
 | Netlify MCP Server | Servidor MCP da Netlify para build, deploy e operações relacionadas                                                          | https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/      | :hourglass: |
 
 ### Plugins
@@ -102,7 +114,7 @@ Skills e coleções de agentes para Claude Code e outros AI coding tools.
 | Andrej Karpathy Skills             | Skill baseada nas observações de Andrej Karpathy sobre falhas comuns de LLMs: pensa antes de codificar, simplicidade, mudanças cirúrgicas e execução orientada a objetivos | https://github.com/multica-ai/andrej-karpathy-skills | :star::star::star::star::star: |
 | TLC Spec Driven                    | Tech Leads Club - Skill para desenvolvimento orientado a especificações com agentes de IA          | https://agent-skills.techleads.club/skills/tlc-spec-driven/ | :star::star::star:             |
 | Napkin                             | Uma habilidade de Claude Code que dá ao agente uma memória persistente de seus erros               | https://github.com/blader/napkin                            | :star:                         |
-| Caveman                            | Skill que força o agente a escrever código simples e primitivo, evitando abstrações desnecessárias | https://skills.sh/juliusbrussee/caveman/caveman             | :hourglass:                    |
+| Caveman                            | Skill que força o agente a escrever código simples e primitivo, evitando abstrações desnecessárias | https://skills.sh/juliusbrussee/caveman/caveman             | :star::star::star::star::star: |
 | Vercel React Best Practices        | Boas práticas para desenvolvimento React na plataforma Vercel                                      | https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices | :hourglass:                    |
 | Next.js Best Practices             | Boas práticas para desenvolvimento com Next.js                                                     | https://skills.sh/vercel-labs/next-skills/next-best-practices| :hourglass:                    |
 | Drizzle ORM                        | Skill para uso do Drizzle ORM em projetos com agentes de IA                                        | https://skills.sh/bobmatnyc/claude-mpm-skills/drizzle-orm   | :hourglass:                    |
@@ -111,7 +123,7 @@ Skills e coleções de agentes para Claude Code e outros AI coding tools.
 | shadcn/ui                          | Skill para uso dos componentes shadcn/ui em projetos com agentes de IA                             | https://skills.sh/shadcn/ui/shadcn                           | :hourglass:                    |
 | Vercel Composition Patterns        | Padrões de composição de componentes e arquitetura para projetos na plataforma Vercel              | https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns| :hourglass:                    |
 | Vitest Best Practices              | Boas práticas para escrita de testes com Vitest                                                    | https://skills.sh/gohypergiant/agent-skills/vitest-best-practices| :hourglass:                    |
-| UI/UX Pro Max                      | Skill avançada para design de interfaces e experiência do usuário                                  | https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max| :hourglass:                    |
+| UI/UX Pro Max                      | Skill avançada para design de interfaces e experiência do usuário                                  | https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max| :star::star::star:             |
 | SEO Audit                          | Skill para auditoria de SEO em projetos web                                                         | https://skills.sh/coreyhaines31/marketingskills/seo-audit    | :hourglass:                    |
 | Grill Me                           | Skill para eliminar ambiguidades no planejamento: interroga sistematicamente suas decisões de design até alcançar entendimento compartilhado | https://mcpmarket.com/tools/skills/grill-me | :hourglass:                    |
 

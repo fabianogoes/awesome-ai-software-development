@@ -106,6 +106,12 @@ claude --dangerously-skip-permissions
 | ---------- | --------- | ---- | --------- |
 | Cursor | IDE | https://cursor.com | :hourglass: |
 
+### Ditado por voz
+
+| Ferramenta | Descrição | Link | Avaliação |
+| ---------- | --------- | ---- | --------- |
+| Wispr Flow | Ditado | https://wisprflow.ai | :star::star::star::star::star: |
+
 ### Frameworks
 
 | Ferramenta | Descrição | Link | Avaliação |
@@ -205,11 +211,13 @@ Repositorio aberto para compartilhar praticas, recursos e referencias sobre dese
             html = (base / "index.html").read_text(encoding="utf-8")
 
             self.assertIn("Playwright MCP", html)
+            self.assertIn('href="#ditado"', html)
+            self.assertIn("Wispr Flow", html)
             self.assertIn("Codex for Claude Code", html)
             self.assertIn("Repositorio aberto para compartilhar praticas", html)
             self.assertIn("Recursos Compartilhados", html)
             self.assertIn("Tip 1", html)
-            self.assertIn("6 ferramentas", stdout.getvalue())
+            self.assertIn("7 ferramentas", stdout.getvalue())
 
 
 if __name__ == "__main__":

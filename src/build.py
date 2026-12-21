@@ -394,6 +394,7 @@ def gen_context_nav():
             [
                 ('CLI Agents', '#cli'),
                 ('IDEs', '#ide'),
+                ('Ditado por voz', '#ditado'),
                 ('Frameworks', '#frameworks'),
                 ('MCP', '#mcp'),
             ],
@@ -1111,6 +1112,7 @@ def build_page(sections_html, stats):
       <div class="nav-group-label">Ferramentas</div>
       <a href="#cli" class="nav-link"><span class="nav-icon">&#9000;</span> CLI Agents</a>
       <a href="#ide" class="nav-link"><span class="nav-icon">&#9998;</span> IDEs</a>
+      <a href="#ditado" class="nav-link"><span class="nav-icon">&#127908;</span> Ditado por voz</a>
       <a href="#frameworks" class="nav-link"><span class="nav-icon">&#9881;</span> Frameworks</a>
       <a href="#mcp" class="nav-link"><span class="nav-icon">&#128279;</span> MCP</a>
       <a href="#plugins" class="nav-link"><span class="nav-icon">&#129525;</span> Plugins</a>
@@ -1232,6 +1234,7 @@ def main():
     # ── Parse sections ──
     cli_rows = parse_table(find_section(readme, '### CLI'))
     ide_rows = parse_table(find_section(readme, '### IDE'))
+    dictation_rows = parse_table(find_section(readme, '### Ditado por voz'))
     fw_rows = parse_table(find_section(readme, '### Frameworks'))
     mcp_rows = parse_table(find_section(readme, '### MCP'))
     plugin_rows = parse_table(find_section(readme, '### Plugins'))
@@ -1275,6 +1278,13 @@ def main():
     # IDE
     ide_html = process_tools(ide_rows)
     all_sections.append(gen_section('ide', '&#9998;', 'green', 'IDEs com IA', ide_html))
+
+    # Dictation
+    dictation_html = process_tools(dictation_rows)
+    all_sections.append(gen_section(
+        'ditado', '&#127908;', 'purple', 'Ditado por voz', dictation_html,
+        subtitle='Ferramentas para transformar fala em texto durante o desenvolvimento.'
+    ))
 
     # Frameworks
     fw_html = process_tools(fw_rows)
@@ -1338,7 +1348,7 @@ def main():
     ))
 
     # ── Stats ──
-    total_tools = len(cli_rows) + len(ide_rows) + len(fw_rows) + len(mcp_rows) + len(plugin_rows) + len(skill_rows)
+    total_tools = len(cli_rows) + len(ide_rows) + len(dictation_rows) + len(fw_rows) + len(mcp_rows) + len(plugin_rows) + len(skill_rows)
     total_concepts = len(concepts)
     total_courses = len(courses)
 
